@@ -1,0 +1,103 @@
+# -------------------------
+# Global OS / Editor Ignore
+# -------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------
+# Backend (Go + Gin + Gorm)
+# -------------------------
+
+# Go build
+backend/bin/
+backend/build/
+backend/dist/
+backend/*.exe
+backend/*.exe~
+backend/*.dll
+backend/*.so
+backend/*.dylib
+
+# Go cache
+/go/pkg/mod/
+/go/bin/
+
+# Environment configs
+backend/.env
+backend/.env.*  
+
+# Coverage and debug
+*.out
+
+# SQLite or local DB files (if used)
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# Frontend (Vite + React)
+# -------------------------
+
+# Node modules
+frontend/node_modules/
+
+# Vite output
+frontend/dist/
+frontend/.vite/
+
+# Environment files
+frontend/.env
+frontend/.env.*
+.env
+.env.*
+
+# Local dev server temp
+frontend/.cache/
+frontend/.temp/
+
+# -------------------------
+# Postman / Misc
+# -------------------------
+
+# Postman backups
+postman/*.backup
+
+# -------------------------
+# Repo-level ignores
+# -------------------------
+
+# Root environment files
+.env
+.env.*
+
+# Dependency directories
+node_modules/
+
+# Temp / build artifacts
+dist/
+build/
+*.tmp
+
